@@ -31,6 +31,10 @@ async function getPublishedBlogArticles(): Promise<BlogArticle[]> {
       slug: "redes-derivacion-profesionales",
       lastModified: new Date("2026-09-30"),
     },
+    {
+      slug: "terapia-online-presencial-hibrida",
+      lastModified: new Date("2026-11-05"),
+    },
     // Futuros artículos se agregarán aquí
   ];
 }

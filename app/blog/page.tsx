@@ -15,6 +15,14 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+    slug: "terapia-online-presencial-hibrida",
+    title:
+      "Terapia online, presencial o híbrida: cómo combinarlas en tu práctica en 2026",
+    description:
+      "Cuándo conviene cada modalidad, cómo decidir caso a caso y cómo armar una agenda híbrida sostenible, con un encuadre claro para ambos formatos.",
+    date: "5 de noviembre, 2026",
+  },
+  {
     slug: "redes-derivacion-profesionales",
     title:
       "Redes de derivación entre profesionales: cómo construir vínculos de confianza",
