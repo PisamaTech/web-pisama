@@ -35,6 +35,10 @@ async function getPublishedBlogArticles(): Promise<BlogArticle[]> {
       slug: "terapia-online-presencial-hibrida",
       lastModified: new Date("2026-11-05"),
     },
+    {
+      slug: "cuantos-pacientes-cubrir-costo-consultorio",
+      lastModified: new Date("2026-12-25"),
+    },
     // Futuros artículos se agregarán aquí
   ];
 }

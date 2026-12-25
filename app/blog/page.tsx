@@ -15,6 +15,13 @@ interface BlogPost {
 
 const blogPosts: BlogPost[] = [
   {
+    slug: "cuantos-pacientes-cubrir-costo-consultorio",
+    title: "¿Cuántos pacientes necesitas para cubrir el costo del consultorio?",
+    description:
+      "Fórmula simple y ejemplos con precios reales para saber cuántas sesiones pagan tu consultorio.",
+    date: "25 de diciembre, 2026",
+  },
+  {
     slug: "terapia-online-presencial-hibrida",
     title:
       "Terapia online, presencial o híbrida: cómo combinarlas en tu práctica en 2026",
