@@ -42,7 +42,7 @@ const blogPosts: BlogPost[] = [
     title: "10 Estrategias Efectivas para Conseguir tus Primeros Pacientes",
     description:
       "Guía completa con estrategias probadas de marketing y networking para psicólogos y terapeutas que inician su práctica privada en Uruguay. Incluye ejemplos prácticos y herramientas digitales.",
-    date: "26 de noviembre, 2025",
+    date: "24 de noviembre, 2025",
   },
   {
     slug: "como-fijar-tarifas-psicologo-uruguay",
