@@ -198,7 +198,7 @@ export default function SiteFooter() {
           </p>
           <div className="mt-4 flex space-x-6 sm:mt-0">
             <a
-              href="tel:+5985961360"
+              href="tel:+59895961360"
               target="_blank"
               itemProp="telephone"
               itemScope

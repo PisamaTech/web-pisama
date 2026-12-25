@@ -94,7 +94,7 @@ export default function ContactInfoSection() {
             </p>
             <p className="flex items-center font-sans text-primary">
               <FaPhoneAlt className="mr-3 h-4 w-5 text-terracotta-suave" />{" "}
-              <a className="hover:text-terracotta-suave" href="tel:+5985961360">
+              <a className="hover:text-terracotta-suave" href="tel:+59895961360">
                 +598 95961360
               </a>
             </p>
