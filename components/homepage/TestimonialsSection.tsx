@@ -35,17 +35,15 @@ const testimonials = [
     name: "Laura Gaitan",
     initials: "LG",
     title: "Año y medio en Espacio Pisama",
-    reviewUrl:
-      "https://www.google.com/maps/contrib/107964262785558869711/reviews?hl=es-419",
+    reviewUrl: "https://maps.app.goo.gl/cmaWhBrxnr93cPdt6",
   },
   {
     quote:
       "Este espacio es un excelente lugar para trabajar.\nEs un ambiente tranquilo y siempre limpio.\nGaston es atento y siempre está abierto a recibir cualquier sugerencia y a disposición para resolver cualquier inquietud.",
     name: "Lic. Valentina Xavier",
     initials: "VX",
-    title: "Profesional en Espacio Pisama",
-    reviewUrl:
-      "https://www.google.com/maps/contrib/100652305223555920190/reviews?hl=es-419",
+    title: "Nutricionista · desde agosto de 2023 en Espacio Pisama",
+    reviewUrl: "https://maps.app.goo.gl/fBr1Xd78nYHy6hSB9",
   },
 ];
 
